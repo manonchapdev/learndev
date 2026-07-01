@@ -48,3 +48,27 @@ if (note <10) {
 } else if ( note >= 16 && note <=20) {
     console.log('Très bien')
 }
+
+//Exo libre// 
+// ecrire un programme qui détermine si une année est bissextile ou non. 
+// Une année est bissextile si elle est divisible par 4, 
+// mais pas par 100, 
+// sauf si elle est divisible par 400.
+
+const a = 2026;
+if ( a % 4 === 0 && a % 100 !== 0 || a % 400 === 0 ) {
+    console.log('L\'année est bissextile.');
+} else {
+    console.log('L\'année n\'est pas bissextile.');
+}
+
+// Créer un convertisseur de température".
+// l'utilisateur a une température en Celsieur qu'on veut afficher en Farhenheit et Kelvin.
+ 
+let C = 33 ; 
+
+// Formules //
+let F = C * 9/5 + 32 ;
+let K = C + 273.15 ;
+
+console.log (`La température en Celsius est de ${C}°C, ${F}°F en Farenheit et ${K}°K en Kelvin.`);
